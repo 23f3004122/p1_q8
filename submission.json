@@ -1,0 +1,6 @@
+{
+  "prompt": "/imagine prompt: A surreal architectural scene showing multiple small staircases each ascending upward, arranged side by side, but all merging into one large central staircase that descends downward. The structure feels logically inconsistent but visually continuous. Clean minimal environment, soft lighting, cinematic composition, impossible geometry, M.C. Escher-inspired, smooth stone textures, no text, no numbers, no labels --ar 1:1 --v 6.1 --stylize 300 --quality 2",
+  "model": "Midjourney v6.1",
+  "paradox": "Simpson's Paradox",
+  "visual_logic": "Multiple local upward staircases merge into a single global downward staircase, embodying how subgroup trends reverse when combined."
+}
